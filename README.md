@@ -1,21 +1,51 @@
-# Hi, I'm Rohith 👋
+# Rohith Goud Gargula
 
-Aspiring Data Engineer focused on building reliable, well-documented data pipelines.
+**I build data pipelines that show their working: checked inputs, traceable numbers and stated limits.**
 
-## 🔧 What I work with
-- **Languages:** Python, SQL
-- **Data:** pandas, ETL/ELT pipeline design, data cleaning & validation
-- **Databases:** SQLite, (learning: Snowflake / BigQuery)
-- **Tools:** Git, GitHub
+MSc Data Analytics and Artificial Intelligence | Data engineering, analytics and applied ML | [LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
 
-## 📌 Featured project
-**[Weather ETL Pipeline](https://github.com/Rohith-gargula/weather-etl-pipeline)**
-End-to-end pipeline that extracts live weather data from a public API,
-cleans and validates it with pandas, and loads it into a SQL warehouse —
-with example analytical queries using window functions.
+```mermaid
+flowchart LR
+    A[Extract<br/>APIs, CSV, GTFS] --> B{Validate<br/>contracts, tests}
+    B -->|pass| C[(Model<br/>SQL warehouse)]
+    B -->|fail| Q[Quarantine<br/>and review]
+    C --> D[Explain<br/>BI, ML, NLP]
+```
 
-## 🌱 Currently learning
-Airflow, dbt, and cloud data warehousing
+## Flagship builds
+| Project | Question it answers | Evidence | Stack |
+|---|---|---|---|
+| [**RevenueLeak**](https://github.com/Rohith-gargula/RevenueLeak) | Is a cash gap timing or a real exception? | 541,909 transaction lines; 84/84 *simulated* exceptions detected | Python, SQL, Power BI, DAX |
+| [**DataTrust**](https://github.com/Rohith-gargula/DataTrust) ([live](https://rohith-gargula.github.io/DataTrust/)) | Can analysts trust this data before publishing? | 10/10 *injected* faults detected; 24 automated tests | Python, SQL, data contracts |
+| [**TradePulse**](https://github.com/Rohith-gargula/TradePulse) ([live](https://rohith-gargula.github.io/TradePulse/)) | Where is import dependency concentrated? | 4,049 trade records; 60/60 reconciliation checks | Python, SQL, REST APIs |
+| [**SmartRoute-Riga**](https://github.com/Rohith-gargula/SmartRoute-Riga) | How many QR validations will a route see next hour? | MAE 8.44 vs 21.97 persistence baseline | scikit-learn, Random Forest |
 
-## 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
+## Baltic data lab
+- [**BalticTransport-NLP**](https://github.com/Rohith-gargula/BalticTransport-NLP) ([demo](https://huggingface.co/spaces/rohithgoudgargula/BalticTransport-NLP)): GTFS timetable analytics for Latvia, plus a Latvian, Russian and English NLP pipeline.
+- [**Baltic Power Price Compass**](https://github.com/Rohith-gargula/Baltic-power-price-compass): wholesale electricity prices in Latvia, Lithuania and Estonia, with Riga weather.
+
+<details>
+<summary><b>More projects</b></summary>
+
+- [**COVID-19 Data Platform**](https://github.com/Rohith-gargula/covid19-data-platform): Snowflake, MongoDB, FastAPI and Dash. Capstone for the Accenture Modern Data Engineering Bootcamp (2026).
+- [**Logistics Delivery Analysis**](https://github.com/Rohith-gargula/logistics-delivery-analysis): 96,470 delivered orders, 91.9% on time.
+- [**Sales Data Analysis**](https://github.com/Rohith-gargula/sales-data-analysis): RFM segmentation on synthetic retail data.
+- [**Weather ETL Pipeline**](https://github.com/Rohith-gargula/weather-etl-pipeline): raw snapshots, cleaning and SQL window functions.
+
+</details>
+
+## Toolbox
+| Layer | Tools used in the projects above |
+|---|---|
+| Languages | Python, SQL |
+| Storage | SQLite, PostgreSQL, Snowflake, MongoDB |
+| Pipelines and quality | pandas, REST APIs, data contracts, automated tests, GitHub Actions |
+| Analytics and ML | Power BI, DAX, Excel, scikit-learn, statsmodels |
+| Apps | FastAPI, Dash, Plotly, Gradio |
+
+**Next up:** dbt, production Airflow orchestration and cloud warehousing.
+
+## Recently updated
+<!--RECENT:START-->
+_This list fills in after the first workflow run._
+<!--RECENT:END-->
