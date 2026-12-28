@@ -48,8 +48,8 @@ flowchart LR
 ## Recently updated
 <!--RECENT:START-->
 - [RevenueLeak](https://github.com/Rohith-gargula/RevenueLeak) - 2026-12-27
-- [DataTrust](https://github.com/Rohith-gargula/DataTrust) - 2026-12-26
-- [TradePulse](https://github.com/Rohith-gargula/TradePulse) - 2026-12-26
+- [DataTrust](https://github.com/Rohith-gargula/DataTrust) - 2026-12-27
+- [TradePulse](https://github.com/Rohith-gargula/TradePulse) - 2026-12-27
 - [BalticTransport-NLP](https://github.com/Rohith-gargula/BalticTransport-NLP) - 2026-12-16
 - [Baltic-power-price-compass](https://github.com/Rohith-gargula/Baltic-power-price-compass) - 2026-12-05
 <!--RECENT:END-->
