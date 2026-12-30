@@ -1,29 +1,25 @@
 # Rohith Goud Gargula
 
 **Data Analyst · Business Intelligence · Riga, Latvia**  
-Python · SQL · Power BI · DAX · Statistics | Pursuing an MSc in Data Analytics and Artificial Intelligence  
-Open to analyst roles in finance and operations · [Connect on LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
+[LinkedIn](https://www.linkedin.com/in/rohith-gargula/) · [Dashboard gallery](gallery/) · [Retail brief](https://github.com/Rohith-gargula/Retail-Retention-Analytics/blob/main/RepeatPurchase/Brief.pdf)
 
-## Explore three interactive case studies
+I spent 15 months checking sales and finance records and building reports at HRCS India. I now study Data Analytics and Artificial Intelligence at TSI in Riga. I’m looking for analyst roles in reporting, finance and operations.
 
-**[FX budget risk](https://rohith-gargula.github.io/Rohith-gargula/fx/) · Financial analytics**  
-I tested 432 monthly risk forecasts and simulated 10,000 years of payments to compare hedge costs and funding gaps. [Explore Python, SQL, Power BI and test results](https://github.com/Rohith-gargula/Euro-FX-Budget-Risk)
+## Three decisions you can test
 
-**[VendorLab](https://rohith-gargula.github.io/Rohith-gargula/) · Procurement analytics**  
-Two vendors accounted for 74% of delays across 3,580 assessed deliveries. [Power BI and source code](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics) · [Read the one-page brief](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/blob/main/Brief.pdf) · [See the dashboard](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/blob/main/dashboard/overview.png)
+| Business question | What I found | Explore |
+|---|---|---|
+| When should a retailer follow up? | A 30-day window missed 639 of the 991 buyers who returned within 90 days. | [Try the reminder calculator](https://rohith-gargula.github.io/Rohith-gargula/retail/) · [SQL and models](https://github.com/Rohith-gargula/Retail-Retention-Analytics) |
+| Which supplier needs a closer look? | Two vendors represented 33.6% of assessed volume and 73.6% of delays. | [Compare suppliers](https://rohith-gargula.github.io/Rohith-gargula/) · [Power BI and Python](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics) |
+| Would a 3% cash reserve cover a currency shock? | Under a simulated 10% euro decline, moving from 50% to 75% cover closed a €32,167 funding gap. | [Change the assumptions](https://rohith-gargula.github.io/Rohith-gargula/fx/) · [View the backtest](https://github.com/Rohith-gargula/Euro-FX-Budget-Risk) |
 
-```mermaid
-flowchart LR
-    A[Extract<br/>APIs, CSV, GTFS] --> B{Validate<br/>contracts, tests}
-    B -->|pass| C[(Model<br/>SQL warehouse)]
-    B -->|fail| Q[Quarantine<br/>and review]
-    C --> D[Explain<br/>BI, ML, NLP]
-```
+## Dashboard previews
 
-**[Repeat purchases](https://rohith-gargula.github.io/Rohith-gargula/retail/) · Retail analytics**  
-I compared four approaches to predicting inactivity and sized a reminder test. Detecting a five-point lift would require 704 more buyers. [Read the brief](https://github.com/Rohith-gargula/Retail-Retention-Analytics/blob/main/RepeatPurchase/Brief.pdf) · [Explore the code and Power BI report](https://github.com/Rohith-gargula/Retail-Retention-Analytics)
+<a href="https://rohith-gargula.github.io/Rohith-gargula/retail/"><img width="32%" valign="top" src="gallery/retail.png" alt="Retail retention dashboard"></a> <a href="https://rohith-gargula.github.io/Rohith-gargula/"><img width="32%" valign="top" src="gallery/vendor.png" alt="VendorLab dashboard"></a> <a href="https://rohith-gargula.github.io/Rohith-gargula/fx/"><img width="32%" valign="top" src="gallery/fx.png" alt="FX budget risk dashboard"></a> 
 
-## Flagship builds
+[See full-size screenshots and scenarios](gallery/)
+
+## More work in analytics and data engineering
 | Project | Question it answers | Evidence | Stack |
 |---|---|---|---|
 | [**RevenueLeak**](https://github.com/Rohith-gargula/RevenueLeak) | Is a cash gap timing or a real exception? | 541,909 transaction lines; 84/84 *simulated* exceptions detected | Python, SQL, Power BI, DAX |
@@ -54,7 +50,18 @@ I compared four approaches to predicting inactivity and sized a reminder test. D
 | Analytics and ML | Power BI, DAX, Excel, scikit-learn, statsmodels |
 | Apps | FastAPI, Dash, Plotly, Gradio |
 
-**Next up:** dbt, production Airflow orchestration and cloud warehousing.
+<details>
+<summary>How I check a data pipeline</summary>
+
+```mermaid
+flowchart LR
+    A[Extract<br/>APIs, CSV, GTFS] --> B{Validate<br/>contracts, tests}
+    B -->|pass| C[(Model<br/>SQL warehouse)]
+    B -->|fail| Q[Quarantine<br/>and review]
+    C --> D[Explain<br/>BI, ML, NLP]
+```
+
+</details>
 
 ## Recently updated
 <!--RECENT:START-->
