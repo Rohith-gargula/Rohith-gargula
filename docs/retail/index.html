@@ -1,0 +1,22 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Second purchase | Rohith Goud Gargula</title>
+<style>
+body{margin:0;background:#f7f5ef;color:#192f35;font:16px/1.5 system-ui}main{max-width:900px;margin:auto;padding:4vw}header,nav,section{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}header{border-bottom:1px solid #bac8c5;padding-bottom:18px}a{color:#00695e}h1{font:normal clamp(32px,5vw,55px)/1.07 Georgia;margin:32px 0 15px}button{background:white;border:1px solid #95b0ac;border-radius:20px;padding:8px 15px;font:inherit;cursor:pointer}button[aria-pressed=true]{background:#123d40;color:white}section{margin:22px 0;background:#123d40;color:white;border-radius:14px;padding:22px}strong{display:block;color:#a6f2cc;font-size:30px}article{background:white;padding:22px;border-radius:14px}small{color:#506568}aside{border-left:4px solid #c67532;padding-left:16px;margin:26px 0}.row{display:grid;grid-template-columns:42px 1fr 62px 82px;align-items:center;margin-top:12px;text-align:right;font-size:14px;gap:6px}.track{background:#e5efeb}.bar{height:20px;background:#098372}h2{font-size:21px;margin:0}footer{margin:22px 0}
+</style><main><header>Rohith Goud Gargula · Retail analytics<a href="https://github.com/Rohith-gargula/Rohith-gargula/tree/main/RepeatPurchase">SQL &amp; Python ↗</a></header>
+<h1>When do customers buy again?</h1>
+<p>Follow the same 2,432 buyers from their first recorded purchase. Choose how much time to allow for a second shopping day.</p>
+<nav><b>Repeat purchase window</b><div><button>30 days</button> <button>60 days</button> <button>90 days</button></div></nav>
+<section aria-live=polite id="metrics"></section>
+<article><h2>Repeat purchases by first observed month</h2><small>January–August 2011 · Bars run from 0 to 50% · Counts show repeat buyers / eligible buyers</small><div id="chart"></div></article>
+<aside><b>A 30-day window misses 639 later repeat buyers.</b> Of the 991 people who bought again within 90 days, 64.5% returned after day 30. Test a reminder on day 31 against a random holdout among eligible customers who have yet to return. Compare 90-day repeat rates and net margin after incentives.</aside>
+<details><summary>What counts as a repeat purchase?</summary>One identified buyer on a separate calendar day with a positive quantity and price, excluding cancellation invoices. Credits are not matched back to sales. These are first purchases visible in the dataset. Prior history, promotion exposure and true acquisition dates are unknown. All eight groups have a full 90 days of follow-up.</details>
+<footer><small>Derived from Daqing Chen, <a href="https://doi.org/10.24432/C5BW33">Online Retail</a>, UCI Machine Learning Repository, 2015 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></footer></main>
+<script>
+const rows=[["2011-01", 417, 74, 145, 197], ["2011-02", 380, 52, 113, 163], ["2011-03", 452, 56, 113, 175], ["2011-04", 300, 45, 103, 122], ["2011-05", 284, 35, 75, 94], ["2011-06", 242, 35, 63, 90], ["2011-07", 188, 34, 61, 75], ["2011-08", 169, 21, 48, 75]], buttons=[...document.querySelectorAll('button')];
+function show(i){
+buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+const sum=k=>rows.reduce((s,r)=>s+r[k],0),n=sum(1),y=sum(2+i),pct=x=>(100*x).toFixed(1)+'%';
+document.getElementById('metrics').innerHTML=['Repeat rate','Repeat buyers','No repeat yet'].map((l,k)=>'<div>'+l+'<strong>'+[pct(y/n),y,(n-y).toLocaleString('en-GB')][k]+'</strong></div>').join('');
+document.getElementById('chart').innerHTML=rows.map((r,j)=>'<div class="row"><b>'+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug'][j]+'</b><div class="track"><div class="bar" style="width:'+200*r[2+i]/r[1]+'%"></div></div><b>'+pct(r[2+i]/r[1])+'</b><span>'+r[2+i]+' / '+r[1]+'</span></div>').join('')
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));show(2)
+</script></html>

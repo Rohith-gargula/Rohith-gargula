@@ -4,7 +4,7 @@
 Python · SQL · Power BI · DAX · Statistics | Pursuing an MSc in Data Analytics and Artificial Intelligence  
 Open to analyst roles in finance and operations · [Connect on LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
 
-## Explore two interactive case studies
+## Explore three interactive case studies
 
 **[FX budget risk](https://rohith-gargula.github.io/Rohith-gargula/fx/) · Financial analytics**  
 I tested 432 monthly risk forecasts and simulated 10,000 years of payments to compare hedge costs and funding gaps. [Explore Python, SQL, Power BI and test results](https://github.com/Rohith-gargula/Euro-FX-Budget-Risk)
@@ -19,6 +19,9 @@ flowchart LR
     B -->|fail| Q[Quarantine<br/>and review]
     C --> D[Explain<br/>BI, ML, NLP]
 ```
+
+**[Repeat purchases](https://rohith-gargula.github.io/Rohith-gargula/retail/) · Retail analytics**  
+A 30-day window missed 639 of 991 buyers who returned within 90 days. [See the cohort analysis](RepeatPurchase/)
 
 ## Flagship builds
 | Project | Question it answers | Evidence | Stack |
