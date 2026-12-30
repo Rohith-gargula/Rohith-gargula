@@ -5,6 +5,16 @@
 
 I spent 15 months checking sales and finance records and building reports at HRCS India. I now study Data Analytics and Artificial Intelligence at TSI in Riga. I’m looking for analyst roles in reporting, finance and operations.
 
+## How I check a data pipeline
+
+```mermaid
+flowchart LR
+    A[Extract<br/>APIs, CSV, GTFS] --> B{Validate<br/>contracts, tests}
+    B -->|pass| C[(Model<br/>SQL warehouse)]
+    B -->|fail| Q[Quarantine<br/>and review]
+    C --> D[Explain<br/>BI, ML, NLP]
+```
+
 ## Three decisions you can test
 
 | Business question | What I found | Explore |
@@ -49,19 +59,6 @@ I spent 15 months checking sales and finance records and building reports at HRC
 | Pipelines and quality | pandas, REST APIs, data contracts, automated tests, GitHub Actions |
 | Analytics and ML | Power BI, DAX, Excel, scikit-learn, statsmodels |
 | Apps | FastAPI, Dash, Plotly, Gradio |
-
-<details>
-<summary>How I check a data pipeline</summary>
-
-```mermaid
-flowchart LR
-    A[Extract<br/>APIs, CSV, GTFS] --> B{Validate<br/>contracts, tests}
-    B -->|pass| C[(Model<br/>SQL warehouse)]
-    B -->|fail| Q[Quarantine<br/>and review]
-    C --> D[Explain<br/>BI, ML, NLP]
-```
-
-</details>
 
 ## Recently updated
 <!--RECENT:START-->
