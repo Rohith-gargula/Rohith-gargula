@@ -30,6 +30,6 @@ for c,d,x in db.execute((base/'risk.sql').read_text()):
 for c,rows in series.items():
     assert [d[:7] for d,x in rows]==[f'{y}-{m:02}' for y in range(2015,2026) for m in range(1,13)]
     print(c,len(rows),sorted(x for d,x in rows)[125],max((x,d) for d,x in rows),sum(x>.03 for d,x in rows))
-out = base.parent/'docs/fx/index.html'
+out = base/'historical.html'
 out.parent.mkdir(exist_ok=True,parents=True)
 out.write_text((base/'template.html').read_text(encoding='utf8').replace('DATA_HERE',json.dumps(series)),encoding='utf8')

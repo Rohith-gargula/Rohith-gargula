@@ -7,7 +7,7 @@ Open to analyst roles in finance and operations · [Connect on LinkedIn](https:/
 ## Explore two interactive case studies
 
 **[FX budget risk](https://rohith-gargula.github.io/Rohith-gargula/fx/) · Financial analytics**  
-Would a 3% cash buffer cover a foreign invoice? Across 132 months of ECB data, USD exceeded the buffer eight times and CHF four times. CHF had the largest single funding gap. [Review the Python, SQL and data](https://github.com/Rohith-gargula/Euro-FX-Budget-Risk)
+I tested 432 monthly risk forecasts and simulated 10,000 years of payments to compare hedge costs and funding gaps. [Explore Python, SQL, Power BI and test results](https://github.com/Rohith-gargula/Euro-FX-Budget-Risk)
 
 **[VendorLab](https://rohith-gargula.github.io/Rohith-gargula/) · Procurement analytics**  
 Two vendors accounted for 74% of delays across 3,580 assessed deliveries. [Power BI and source code](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics) · [Read the one-page brief](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/blob/main/Brief.pdf) · [See the dashboard](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/blob/main/dashboard/overview.png)
