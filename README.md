@@ -1,11 +1,16 @@
 # Rohith Goud Gargula
 
-**I build data pipelines that show their working: checked inputs, traceable numbers and stated limits.**
+**Data Analyst · Business Intelligence · Riga, Latvia**  
+Python · SQL · Power BI · DAX · Statistics | Pursuing an MSc in Data Analytics and Artificial Intelligence  
+Open to analyst roles in finance and operations · [Connect on LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
 
-MSc Data Analytics and Artificial Intelligence | Data engineering, analytics and applied ML | [LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
+## Explore two interactive case studies
 
-**Featured analysis · [VendorLab](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics)**  
-Two vendors accounted for 74% of delays across 3,580 assessed deliveries. [**Explore the live dashboard**](https://rohith-gargula.github.io/Rohith-gargula/) · [Read the one-page brief](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/blob/main/Brief.pdf) · [See the dashboard](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/blob/main/dashboard/overview.png)
+**[FX budget risk](https://rohith-gargula.github.io/Rohith-gargula/fx/) · Financial analytics**  
+Would a 3% cash buffer cover a foreign invoice? Across 132 months of ECB data, USD exceeded the buffer eight times and CHF four times. CHF had the largest single funding gap. [Review the Python, SQL and data](FXRisk/)
+
+**[VendorLab](https://rohith-gargula.github.io/Rohith-gargula/) · Procurement analytics**  
+Two vendors accounted for 74% of delays across 3,580 assessed deliveries. [Power BI and source code](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics) · [Read the one-page brief](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/blob/main/Brief.pdf) · [See the dashboard](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics/blob/main/dashboard/overview.png)
 
 ```mermaid
 flowchart LR

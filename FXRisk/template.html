@@ -1,0 +1,28 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>FX budget risk | Rohith Goud Gargula</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f1;color:#122d39;font:16px/1.5 system-ui}main{max-width:1070px;margin:auto;padding:4vw}header,section,nav{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}header{font-weight:650;border-bottom:1px solid #becdc8;padding-bottom:14px}a{color:#00685f}h1{font:normal clamp(34px,5vw,58px)/1.08 Georgia;margin:30px 0 12px}nav{background:#123544;color:white;padding:20px;border-radius:12px;margin:24px 0}input,select{display:block;font:inherit;width:100%;accent-color:#91e7c9;padding:5px;border-radius:5px;border:0}label{flex:1 1 175px}article,figure{background:white;border:1px solid #dae2dc;border-radius:12px;padding:20px;margin:0}article{flex:1 1 200px}strong{display:block;font-size:30px;font-variant-numeric:tabular-nums}figure{margin:18px 0}svg{width:100%;display:block}small{color:#45616a}#insight{border-left:4px solid #b45625;padding-left:14px}summary{cursor:pointer}footer{margin-top:24px}b{color:#ab4917}
+</style><main><header>Rohith Goud Gargula · Treasury analytics <a href="https://github.com/Rohith-gargula/Rohith-gargula/tree/main/FXRisk">Python & SQL ↗</a></header>
+<h1>Would your cash buffer cover the invoice?</h1>
+Simulate a foreign supplier payment from one month-end to the next using ECB reference rates. Each month starts with the same euro budget.
+<nav><label>Invoice currency<select id="cc"></select></label><label>Booking value (€)<input type=number min=1 max=1000000000 id="amount" value=100000></label><label>Cash buffer · <span id="pct"></span><input id="buffer" type=range min=0 max=15 step=.5 value=3></label></nav>
+<section aria-live=polite><article>Months over budget + buffer<strong id="count"></strong></article><article>95th percentile extra cost<strong id="tail"></strong></article><article>Largest extra cost<strong id="worst"></strong></article></section>
+<figure><section><span>Monthly change in euro cost</span><small>Teal · within buffer &nbsp; <b>Orange · exceeds buffer</b></small></section>
+<svg viewBox="0 0 890 245" role="img" aria-label="Monthly percentage changes with a dashed cash buffer line" id="chart"></svg>
+<div id="insight"></div></figure>
+<details><summary>How to read these numbers</summary><p>132 monthly payments per currency, January 2015 through December 2025. Divide the previous month's last published rate by this month's last rate and subtract one. A positive result increases euro cost. The 95th percentile is observation 126 in ascending order. The buffer only changes the funding threshold. No hedge, spread, interest or fee is included. Historical outcomes cannot guarantee coverage.</p></details>
+<footer><small>Source · <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">European Central Bank</a> · Simulated invoices · <a href="https://github.com/Rohith-gargula">More projects</a></small></footer></main>
+<script>
+const data=DATA_HERE, el=id=>document.getElementById(id), euro=n=>n.toLocaleString('en-IE',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+for(const c in data)el('cc').add(new Option(c,c));
+function draw(){
+const rows=data[el('cc').value], a=el('amount').valueAsNumber, b=+el('buffer').value/100, sorted=rows.slice().sort((x,y)=>x[1]-y[1]), [date,w]=sorted[131], n=rows.filter(r=>r[1]>b).length;
+if(!el('amount').checkValidity()||!a){el('amount').reportValidity();return}
+el('pct').textContent=el('buffer').value+'%';
+el('count').textContent=n+' / 132';el('tail').textContent=euro(sorted[125][1]*a);el('worst').textContent=euro(w*a);
+el('insight').textContent='Peak stress on '+date+' · Payment '+euro(a*(1+w))+' against '+euro(a*(1+b))+' available. '+(w>b?'Funding gap of '+euro(a*(w-b))+'.':'The buffer covered every observed month.');
+let s='',y=x=>138-760*x;
+for(let t of [-10,-5,0,5,10,15])s+='<path stroke="#d6e0df" d="M50 '+y(t/100)+'h830"/><text x="0" y="'+(5+y(t/100))+'">'+t+'%</text>';
+rows.forEach(([d,x],i)=>{let l=52+i*6.25;s+='<rect x="'+l+'" y="'+Math.min(138,y(x))+'" width="5" height="'+Math.abs(760*x)+'" fill="'+(x>b?'#c55720':'#087b70')+'"><title>'+d+' · '+(100*x).toFixed(2)+'%</title></rect>';if(i%12===0)s+='<text x="'+l+'" y="238">'+d.slice(0,4)+'</text>'});
+el('chart').innerHTML=s+'<path stroke="#142d39" stroke-dasharray="5 4" d="M50 '+y(b)+'h830"/>';
+}document.oninput=draw;draw()
+</script></html>
