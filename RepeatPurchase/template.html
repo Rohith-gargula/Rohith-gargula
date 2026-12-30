@@ -9,6 +9,17 @@ body{margin:0;background:#f7f5ef;color:#192f35;font:16px/1.5 system-ui}main{max-
 <article><h2>Repeat purchases by first observed month</h2><small>January–August 2011 · Bars run from 0 to 50% · Counts show repeat buyers / eligible buyers</small><div id="chart"></div></article>
 <aside><b>A 30-day window misses 639 later repeat buyers.</b> Of the 991 people who bought again within 90 days, 64.5% returned after day 30. Test a reminder on day 31 against a random holdout among eligible customers who have yet to return. Compare 90-day repeat rates and net margin after incentives.</aside>
 <details><summary>What counts as a repeat purchase?</summary>One identified buyer on a separate calendar day with a positive quantity and price, excluding cancellation invoices. Credits are not matched back to sales. These are first purchases visible in the dataset. Prior history, promotion exposure and true acquisition dates are unknown. All eight groups have a full 90 days of follow-up.</details>
+<article><small>02 &nbsp; / &nbsp; CUSTOMER RISK · AUGUST 2011</small><h2>Which customers went quiet?</h2>
+<p>793 of 2,298 active buyers made no purchase in the next 90 days. Compare eight groups based on recency, shopping days and spend.</p>
+<select style="font:inherit;padding:8px;max-width:100%" id="seg"></select><p id="detail"></p>
+<small>Recent means within 30 days. Repeat means two or more shopping days in 120 days. High means at least £432.10 spent.</small>
+<h3>How well did the models rank inactivity?</h3><div id="ranking"></div>
+<p>Higher ROC AUC indicates better ranking. The forest barely improved on logistic regression. Use the simpler model for a pilot and validate in another season.</p></article>
+<br><article><small>03 &nbsp; / &nbsp; EXPERIMENT PLANNER · SIMULATED</small><h2>Would a day-31 reminder pay for itself?</h2>
+<p>Among 2,080 buyers without a second purchase by day 30, 639 returned by day 90. Use this 30.72% baseline for planning.</p>
+<label>Assumed increase in return rate <select style="font:inherit" id="lift"></select></label>
+<section id="impact"></section><p id="decision"></p>
+<small>£15 contribution per incremental buyer and £0.50 per contacted buyer. Equal groups, two-sided 5% significance and 80% power. No campaign was run.</small></article>
 <footer><small>Derived from Daqing Chen, <a href="https://doi.org/10.24432/C5BW33">Online Retail</a>, UCI Machine Learning Repository, 2015 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></footer></main>
 <script>
 const rows=ROWS_HERE, buttons=[...document.querySelectorAll('button')];
@@ -19,4 +30,12 @@ document.getElementById('metrics').innerHTML=['Repeat rate','Repeat buyers','No 
 document.getElementById('chart').innerHTML=rows.map((r,j)=>'<div class="row"><b>'+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug'][j]+'</b><div class="track"><div class="bar" style="width:'+200*r[2+i]/r[1]+'%"></div></div><b>'+pct(r[2+i]/r[1])+'</b><span>'+r[2+i]+' / '+r[1]+'</span></div>').join('')
 }
 buttons.forEach((b,i)=>b.onclick=()=>show(i));show(2)
+const result=RESULTS_HERE,sel=document.getElementById('seg'),lift=document.getElementById('lift');
+result.segments.forEach((v,i)=>sel.add(new Option(v[0],i)));
+sel.onchange=()=>{const [s,n,l,p,a]=result.segments[sel.value];document.getElementById('detail').textContent=l+' of '+n+' buyers were inactive ('+(100*l/n).toFixed(1)+'%). Average 90-day gross spend was £'+a.toFixed(2)+' versus £'+p.toFixed(2)+' estimated from the earlier group.'};
+sel.value=3;sel.onchange();
+document.getElementById('ranking').innerHTML=result.models.map(([m,v])=>'<p>'+m+' · '+v.toFixed(3)+'</p><div class="track"><div class="bar" style="width:'+100*v+'%"></div></div>').join('');
+result.plan.forEach(([d],i)=>lift.add(new Option(d+' pp',i)));
+lift.onchange=()=>{const [d,n,v]=result.plan[lift.value];document.getElementById('impact').innerHTML='<div>Estimated net per 1,000<strong>'+v.toLocaleString('en-GB',{style:'currency',currency:'GBP',maximumFractionDigits:0})+'</strong></div><div>Buyers per arm<strong>'+n.toLocaleString('en-GB')+'</strong></div>';document.getElementById('decision').textContent=2*n>2080?'The historical pool falls short by '+(2*n-2080)+' buyers. Recruit more cohorts before testing.':'The historical count is large enough on paper. Check consent and current conversion rates first.'};
+lift.value=2;lift.onchange()
 </script></html>

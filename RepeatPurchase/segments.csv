@@ -1,0 +1,9 @@
+segment,buyers,inactive,predicted_gbp,observed_gbp
+Lapsed repeat high,287,61,562.74,1023.12
+Lapsed repeat low,93,38,226.16,224.82
+Lapsed single high,245,98,474.48,767.57
+Lapsed single low,738,361,126.84,268.28
+Recent repeat high,579,73,1750.3,2527.68
+Recent repeat low,90,31,228.02,254.04
+Recent single high,81,37,304.75,549.49
+Recent single low,185,94,122.01,556.43

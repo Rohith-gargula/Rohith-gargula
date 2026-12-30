@@ -1,0 +1,218 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Cohort",
+        "columns": [
+          {
+            "name": "Cohort",
+            "sourceColumn": "Cohort",
+            "dataType": "string",
+            "lineageTag": "310e23d8-ba10-5038-a796-e6c7b280e870",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "M1",
+            "sourceColumn": "M1",
+            "dataType": "double",
+            "lineageTag": "7f4112fe-17c5-566e-b8eb-dcd6d9762947",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "M2",
+            "sourceColumn": "M2",
+            "dataType": "double",
+            "lineageTag": "bb4a9c65-14f9-5e06-a37e-2991c30e0692",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "M3",
+            "sourceColumn": "M3",
+            "dataType": "double",
+            "lineageTag": "165a1cb4-61bf-5e75-91f4-5f4cbd4554d8",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "M4",
+            "sourceColumn": "M4",
+            "dataType": "double",
+            "lineageTag": "fb193d8c-665e-5d84-8915-edc0334a25d7",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Cohort \u2022 Eligible buyers",
+            "expression": "MAX('Cohort'[M1])",
+            "formatString": "0",
+            "lineageTag": "8f013e8e-3861-5b20-9756-6637557a28ea"
+          },
+          {
+            "name": "Cohort \u2022 Within 30 days",
+            "expression": "MAX('Cohort'[M2])",
+            "formatString": "0",
+            "lineageTag": "b5d636d0-ce56-5918-a076-ebaf1f50bbab"
+          },
+          {
+            "name": "Cohort \u2022 Within 60 days",
+            "expression": "MAX('Cohort'[M3])",
+            "formatString": "0",
+            "lineageTag": "ae727017-fa80-5480-b0dc-a462bd70412e"
+          },
+          {
+            "name": "Cohort \u2022 Within 90 days",
+            "expression": "MAX('Cohort'[M4])",
+            "formatString": "0",
+            "lineageTag": "c8d7ec06-9c25-51c6-b122-d6c2e73f63bf"
+          },
+          {
+            "name": "Cohort KPI 1",
+            "expression": "\"UCI Online Retail\"",
+            "lineageTag": "88991747-acc7-5058-90ee-5c4f19fb738b"
+          },
+          {
+            "name": "Cohort KPI 2",
+            "expression": "SUM('Cohort'[M1])",
+            "lineageTag": "84057e99-d496-5928-aa39-d67c6128bc1f"
+          },
+          {
+            "name": "Cohort KPI 3",
+            "expression": "FORMAT(DIVIDE(SUM('Cohort'[M4]),SUM('Cohort'[M1])), \"0.0%\")",
+            "lineageTag": "07dda8c5-e68e-5b6f-9e79-58132132725d"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Cohort",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Cohort=text,M1=number,M2=number,M3=number,M4=number], {{\"2011-01\",417,74,145,197},{\"2011-02\",380,52,113,163},{\"2011-03\",452,56,113,175},{\"2011-04\",300,45,103,122},{\"2011-05\",284,35,75,94},{\"2011-06\",242,35,63,90},{\"2011-07\",188,34,61,75},{\"2011-08\",169,21,48,75}})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "lineageTag": "e884d735-773f-5dce-bd5a-2e1ebdd2c95e"
+      },
+      {
+        "name": "Segment",
+        "columns": [
+          {
+            "name": "Segment",
+            "sourceColumn": "Segment",
+            "dataType": "string",
+            "lineageTag": "9e00530e-c6cf-51b3-a7f1-434a2da6a5e2",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "M1",
+            "sourceColumn": "M1",
+            "dataType": "double",
+            "lineageTag": "e2925940-d185-5036-871d-7974c7573dc3",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "M2",
+            "sourceColumn": "M2",
+            "dataType": "double",
+            "lineageTag": "df62467c-23a8-5106-a519-6825865d8e90",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "M3",
+            "sourceColumn": "M3",
+            "dataType": "double",
+            "lineageTag": "8d374da2-5568-510f-88db-2ebabaa7dc4c",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "M4",
+            "sourceColumn": "M4",
+            "dataType": "double",
+            "lineageTag": "90fc663b-5b95-55af-bdf8-6897a4f0ecf7",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Segment \u2022 Active buyers at cutoff",
+            "expression": "MAX('Segment'[M1])",
+            "formatString": "0",
+            "lineageTag": "82b301b3-276e-54b1-96d8-0c8f684624c1"
+          },
+          {
+            "name": "Segment \u2022 Inactive over next 90 days",
+            "expression": "MAX('Segment'[M2])",
+            "formatString": "0",
+            "lineageTag": "dbc5396a-269d-5a19-96bf-75a4c824ca10"
+          },
+          {
+            "name": "Segment \u2022 Estimated gross spend (\u00a3)",
+            "expression": "MAX('Segment'[M3])",
+            "formatString": "0",
+            "lineageTag": "4a21beff-2f80-53a0-8f95-7de95d202eae"
+          },
+          {
+            "name": "Segment \u2022 Observed gross spend (\u00a3)",
+            "expression": "MAX('Segment'[M4])",
+            "formatString": "0",
+            "lineageTag": "40c5d936-548c-55b9-86d9-84915e4efbcc"
+          },
+          {
+            "name": "Segment KPI 1",
+            "expression": "\"UCI Online Retail\"",
+            "lineageTag": "1405e17f-dc7c-58f4-9681-b57d391d5e1b"
+          },
+          {
+            "name": "Segment KPI 2",
+            "expression": "SUM('Segment'[M1])",
+            "lineageTag": "7d9e9c80-ff14-557c-85db-3f4f3e369d40"
+          },
+          {
+            "name": "Segment KPI 3",
+            "expression": "FORMAT(DIVIDE(SUM('Segment'[M2]),SUM('Segment'[M1])), \"0.0%\")",
+            "lineageTag": "25144ccc-8d86-557d-9add-8dc90ebcd6ab"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Segment",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Segment=text,M1=number,M2=number,M3=number,M4=number], {{\"Lapsed repeat high\",287,61,562.74,1023.12},{\"Lapsed repeat low\",93,38,226.16,224.82},{\"Lapsed single high\",245,98,474.48,767.57},{\"Lapsed single low\",738,361,126.84,268.28},{\"Recent repeat high\",579,73,1750.3,2527.68},{\"Recent repeat low\",90,31,228.02,254.04},{\"Recent single high\",81,37,304.75,549.49},{\"Recent single low\",185,94,122.01,556.43}})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "lineageTag": "bc490f57-ff3f-588b-823c-7cd4ee91e342"
+      }
+    ],
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Cohort\", \"Segment\"]"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      }
+    ]
+  }
+}

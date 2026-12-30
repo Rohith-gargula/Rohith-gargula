@@ -1,0 +1,5 @@
+model,auc,ap,brier
+Train prior,0.5,0.3451,0.2403
+Recency only,0.6138,0.4438,0.2371
+Logistic RFM,0.7093,0.5133,0.2141
+Random forest,0.7114,0.513,0.213
