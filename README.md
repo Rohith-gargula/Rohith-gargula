@@ -5,7 +5,7 @@
 MSc Data Analytics and Artificial Intelligence | Data engineering, analytics and applied ML | [LinkedIn](https://www.linkedin.com/in/rohith-gargula/)
 
 **Featured analysis · [VendorLab](https://github.com/Rohith-gargula/Rohith-gargula/tree/main/VendorLab)**  
-Two vendors accounted for 74% of delays across 3,580 assessed deliveries. [Read the one-page brief](https://github.com/Rohith-gargula/Rohith-gargula/blob/main/VendorLab/Brief.pdf) · [See the dashboard](https://github.com/Rohith-gargula/Rohith-gargula/blob/main/VendorLab/dashboard/overview.png)
+Two vendors accounted for 74% of delays across 3,580 assessed deliveries. [**Explore the live dashboard**](https://rohith-gargula.github.io/Rohith-gargula/) · [Read the one-page brief](https://github.com/Rohith-gargula/Rohith-gargula/blob/main/VendorLab/Brief.pdf) · [See the dashboard](https://github.com/Rohith-gargula/Rohith-gargula/blob/main/VendorLab/dashboard/overview.png)
 
 ```mermaid
 flowchart LR
