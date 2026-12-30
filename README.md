@@ -21,7 +21,7 @@ flowchart LR
 ```
 
 **[Repeat purchases](https://rohith-gargula.github.io/Rohith-gargula/retail/) · Retail analytics**  
-I compared four approaches to predicting inactivity and sized a reminder test. Detecting a five-point lift would require 704 more buyers. [Read the brief](RepeatPurchase/Brief.pdf) · [Explore the code and Power BI report](RepeatPurchase/)
+I compared four approaches to predicting inactivity and sized a reminder test. Detecting a five-point lift would require 704 more buyers. [Read the brief](https://github.com/Rohith-gargula/Retail-Retention-Analytics/blob/main/RepeatPurchase/Brief.pdf) · [Explore the code and Power BI report](https://github.com/Rohith-gargula/Retail-Retention-Analytics)
 
 ## Flagship builds
 | Project | Question it answers | Evidence | Stack |
