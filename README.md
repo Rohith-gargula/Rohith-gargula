@@ -11,6 +11,12 @@ I spent 15 months checking sales and finance records and building reports at HRC
 
 <a href="https://github.com/Rohith-gargula/Retail-Retention-Analytics"><img width="32%" src="gallery/retail-cover.svg" alt="Retail-Retention-Analytics"></a> <a href="https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics"><img width="32%" src="gallery/vendor-cover.svg" alt="VendorLab-Supplier-Risk-Analytics"></a> <a href="https://github.com/Rohith-gargula/Euro-FX-Budget-Risk"><img width="32%" src="gallery/fx-cover.svg" alt="Euro-FX-Budget-Risk"></a>
 
+<a href="https://github.com/Rohith-gargula/SmartRoute-Riga"><img width="32%" src="gallery/Smart-cover.svg" alt="SmartRoute-Riga"></a> <a href="https://github.com/Rohith-gargula/BalticTransport-NLP"><img width="32%" src="gallery/Transport-cover.svg" alt="BalticTransport-NLP"></a> <a href="https://github.com/Rohith-gargula/Baltic-power-price-compass"><img width="32%" src="gallery/Power-cover.svg" alt="Baltic-power-price-compass"></a>
+
+<a href="https://github.com/Rohith-gargula/covid19-data-platform"><img width="32%" src="gallery/COVID-cover.svg" alt="covid19-data-platform"></a> <a href="https://github.com/Rohith-gargula/logistics-delivery-analysis"><img width="32%" src="gallery/Logistics-cover.svg" alt="logistics-delivery-analysis"></a> <a href="https://github.com/Rohith-gargula/sales-data-analysis"><img width="32%" src="gallery/Sales-cover.svg" alt="sales-data-analysis"></a>
+
+<a href="https://github.com/Rohith-gargula/weather-etl-pipeline"><img width="32%" src="gallery/Weather-cover.svg" alt="weather-etl-pipeline"></a> <a href="https://github.com/Rohith-gargula/BalticTransport-NLP/tree/main/BalticTransport-ML"><img width="32%" src="gallery/Journey-cover.svg" alt="Journey duration"></a> 
+
 Open a cover for the code and analysis, or [browse the dashboard screenshots](gallery/).
 
 ## How I check a data pipeline
