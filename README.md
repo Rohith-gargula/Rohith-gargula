@@ -5,6 +5,14 @@
 
 I spent 15 months checking sales and finance records and building reports at HRCS India. I now study Data Analytics and Artificial Intelligence at TSI in Riga. I’m looking for analyst roles in reporting, finance and operations.
 
+## Selected projects
+
+<a href="https://github.com/Rohith-gargula/RevenueLeak"><img width="32%" src="gallery/RevenueLeak-cover.svg" alt="RevenueLeak"></a> <a href="https://github.com/Rohith-gargula/DataTrust"><img width="32%" src="gallery/DataTrust-cover.svg" alt="DataTrust"></a> <a href="https://github.com/Rohith-gargula/TradePulse"><img width="32%" src="gallery/TradePulse-cover.svg" alt="TradePulse"></a>
+
+<a href="https://github.com/Rohith-gargula/Retail-Retention-Analytics"><img width="32%" src="gallery/retail-cover.svg" alt="Retail-Retention-Analytics"></a> <a href="https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics"><img width="32%" src="gallery/vendor-cover.svg" alt="VendorLab-Supplier-Risk-Analytics"></a> <a href="https://github.com/Rohith-gargula/Euro-FX-Budget-Risk"><img width="32%" src="gallery/fx-cover.svg" alt="Euro-FX-Budget-Risk"></a>
+
+Open a cover for the code and analysis, or [browse the dashboard screenshots](gallery/).
+
 ## How I check a data pipeline
 
 ```mermaid
@@ -22,12 +30,6 @@ flowchart LR
 | When should a retailer follow up? | A 30-day window missed 639 of the 991 buyers who returned within 90 days. | [Try the reminder calculator](https://rohith-gargula.github.io/Rohith-gargula/retail/) · [SQL and models](https://github.com/Rohith-gargula/Retail-Retention-Analytics) |
 | Which supplier needs a closer look? | Two vendors represented 33.6% of assessed volume and 73.6% of delays. | [Compare suppliers](https://rohith-gargula.github.io/Rohith-gargula/) · [Power BI and Python](https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics) |
 | Would a 3% cash reserve cover a currency shock? | Under a simulated 10% euro decline, moving from 50% to 75% cover closed a €32,167 funding gap. | [Change the assumptions](https://rohith-gargula.github.io/Rohith-gargula/fx/) · [View the backtest](https://github.com/Rohith-gargula/Euro-FX-Budget-Risk) |
-
-## Dashboard previews
-
-<a href="https://rohith-gargula.github.io/Rohith-gargula/retail/"><img width="32%" valign="top" src="gallery/retail.png" alt="Retail retention dashboard"></a> <a href="https://rohith-gargula.github.io/Rohith-gargula/"><img width="32%" valign="top" src="gallery/vendor.png" alt="VendorLab dashboard"></a> <a href="https://rohith-gargula.github.io/Rohith-gargula/fx/"><img width="32%" valign="top" src="gallery/fx.png" alt="FX budget risk dashboard"></a> 
-
-[See full-size screenshots and scenarios](gallery/)
 
 ## More work in analytics and data engineering
 | Project | Question it answers | Evidence | Stack |
