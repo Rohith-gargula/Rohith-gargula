@@ -70,9 +70,9 @@ flowchart LR
 
 ## Recently updated
 <!--RECENT:START-->
-- [RevenueLeak](https://github.com/Rohith-gargula/RevenueLeak) - 2026-12-27
-- [DataTrust](https://github.com/Rohith-gargula/DataTrust) - 2026-12-27
-- [TradePulse](https://github.com/Rohith-gargula/TradePulse) - 2026-12-27
-- [BalticTransport-NLP](https://github.com/Rohith-gargula/BalticTransport-NLP) - 2026-12-16
-- [Baltic-power-price-compass](https://github.com/Rohith-gargula/Baltic-power-price-compass) - 2026-12-05
+- [BalticTransport-NLP](https://github.com/Rohith-gargula/BalticTransport-NLP) - 2026-12-31
+- [weather-etl-pipeline](https://github.com/Rohith-gargula/weather-etl-pipeline) - 2026-12-31
+- [sales-data-analysis](https://github.com/Rohith-gargula/sales-data-analysis) - 2026-12-31
+- [logistics-delivery-analysis](https://github.com/Rohith-gargula/logistics-delivery-analysis) - 2026-12-31
+- [covid19-data-platform](https://github.com/Rohith-gargula/covid19-data-platform) - 2026-12-31
 <!--RECENT:END-->
