@@ -1,0 +1,5 @@
+ID,Source,Owner,Due,Status,AsOf
+2,Elina will reconcile supplier IDs by 2027-01-04.,Elina,2027-01-04,Overdue,2027-01-07
+4,Arun to send the updated mapping by 2027-01-10.,Arun,2027-01-10,Open,2027-01-07
+5,Please confirm a finance reviewer.,,,Incomplete,2027-01-07
+7,Iris will check the exception report by Friday.,Iris,,Incomplete,2027-01-07

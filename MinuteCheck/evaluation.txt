@@ -1,0 +1,15 @@
+Synthetic line classification only. Owner and date extraction excluded.
+              precision    recall  f1-score   support
+
+      Action      1.000     1.000     1.000         6
+    Decision      0.714     0.833     0.769         6
+        Risk      1.000     0.667     0.800         6
+      Update      0.857     1.000     0.923         6
+
+    accuracy                          0.875        24
+   macro avg      0.893     0.875     0.873        24
+weighted avg      0.893     0.875     0.873        24
+
+16. Expected Risk, predicted Decision | A staff shortage threatens the timetable.
+22. Expected Decision, predicted Update | The team voted for a single cutover.
+23. Expected Risk, predicted Decision | We might miss the closing window.

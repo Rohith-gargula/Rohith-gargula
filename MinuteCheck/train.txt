@@ -1,0 +1,42 @@
+Action|Ada will review the export by 2026-04-04.
+Action|Tom to send the test results.
+Action|Please check the purchase orders.
+Action|Nora must confirm the plan by Friday.
+Action|Action: Lee to validate the tax codes.
+Action|Leo will update the dashboard.
+Action|Please assign an owner for training.
+Action|Ben to compare balances by 2026-05-01.
+Action|Ava will resolve the missing values.
+Action|Ella must draft the project brief.
+Action|Pia to confirm the revised launch date.
+Action|Jo will circulate the minutes by Monday.
+Risk|Risk: missing access could delay testing.
+Risk|A vendor delay may block launch.
+Risk|The rollout is blocked by incorrect codes.
+Risk|Duplicate records threaten the migration.
+Risk|Open defects could delay the pilot.
+Risk|There is a risk of incorrect tax postings.
+Risk|Incomplete documentation may block training.
+Risk|Testing is blocked by missing approvals.
+Risk|An outage could impact the launch.
+Risk|The budget is at risk due to rising costs.
+Decision|We agreed to retain the old mapping.
+Decision|Decision: postpone the pilot.
+Decision|The board approved the revised plan.
+Decision|We decided to use two test cycles.
+Decision|We agreed on the launch window.
+Decision|The team approved the budget.
+Decision|Decision: proceed with phase two.
+Decision|The committee decided to freeze changes.
+Decision|We chose the new supplier.
+Decision|The board rejected the extension.
+Update|The export is complete.
+Update|Nora sent the draft yesterday.
+Update|The team finished validation.
+Update|The dashboard was updated last week.
+Update|The training session ended early.
+Update|Tom completed the review.
+Update|No further updates today.
+Update|We received the latest report.
+Update|The meeting started at noon.
+Update|Yesterday the pilot was completed.

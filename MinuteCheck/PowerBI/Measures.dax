@@ -1,0 +1,10 @@
+-- Import Actions.csv as Actions. Add each measure separately.
+Action Count = COUNTROWS(Actions) + 0
+
+Pending Review = CALCULATE([Action Count], Actions[Status] = "Review") + 0
+
+Overdue = CALCULATE([Action Count], Actions[Status] = "Overdue") + 0
+
+Missing Details = CALCULATE([Action Count], Actions[Status] = "Incomplete") + 0
+
+Closed Share of Reviewed = DIVIDE(CALCULATE([Action Count], Actions[Status] = "Closed"), CALCULATE([Action Count], Actions[Status] <> "Review"))

@@ -1,0 +1,24 @@
+Action|Marta will verify supplier balances by 2027-01-08.
+Risk|Unmapped accounts may block reconciliation.
+Decision|The board approved a smaller migration batch.
+Update|The support team completed onboarding.
+Action|Liam to prepare the handover.
+Update|We received the invoice file.
+Risk|Licence expiry could delay sign-off.
+Decision|We agreed to keep the staging database.
+Action|Please investigate the duplicate invoices.
+Decision|The steering group decided to pause deployment.
+Update|The procurement workshop ended yesterday.
+Risk|Payment processing is blocked by missing keys.
+Action|Dina must notify the region by 2027-02-11.
+Update|The supplier list is complete.
+Decision|The committee rejected the new terms.
+Risk|A staff shortage threatens the timetable.
+Action|Can someone check the import totals?
+Risk|The missing backup puts recovery at risk.
+Update|Niko shared the attendance report.
+Decision|We chose a phased rollout.
+Action|Rita will document the approval steps by Friday.
+Decision|The team voted for a single cutover.
+Risk|We might miss the closing window.
+Update|The new build was released last night.

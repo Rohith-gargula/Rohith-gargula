@@ -7,6 +7,8 @@ I spent 15 months checking sales and finance records and building reports at HRC
 
 ## Selected projects
 
+[**MinuteCheck · AI programme support**](MinuteCheck/) — Review meeting actions, trace decisions to source notes and check the risks the model missed.
+
 <a href="https://github.com/Rohith-gargula/RevenueLeak"><img width="32%" src="gallery/RevenueLeak-cover.svg" alt="RevenueLeak"></a> <a href="https://github.com/Rohith-gargula/DataTrust"><img width="32%" src="gallery/DataTrust-cover.svg" alt="DataTrust"></a> <a href="https://github.com/Rohith-gargula/TradePulse"><img width="32%" src="gallery/TradePulse-cover.svg" alt="TradePulse"></a>
 
 <a href="https://github.com/Rohith-gargula/Retail-Retention-Analytics"><img width="32%" src="gallery/retail-cover.svg" alt="Retail-Retention-Analytics"></a> <a href="https://github.com/Rohith-gargula/VendorLab-Supplier-Risk-Analytics"><img width="32%" src="gallery/vendor-cover.svg" alt="VendorLab-Supplier-Risk-Analytics"></a> <a href="https://github.com/Rohith-gargula/Euro-FX-Budget-Risk"><img width="32%" src="gallery/fx-cover.svg" alt="Euro-FX-Budget-Risk"></a>
